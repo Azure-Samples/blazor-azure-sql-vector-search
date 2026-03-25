@@ -3,3 +3,6 @@
 name: blazor-azure-sql-vector-search
 metadata:
   template: blazor-azure-sql-vector-search@0.0.1-beta
+infrastructure:
+  provider: bicep
+  path: blazor-azure-sql-vector-search/infra
